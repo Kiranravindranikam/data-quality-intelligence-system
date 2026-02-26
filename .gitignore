@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+reports/
+cleaned_data/
+temp_uploaded.csv
